@@ -3,32 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Tools — PDF Tools, CBM Calculator, Background Remover, 100% Browser-Based</title>
-<meta name="description" content="Free online tools that run entirely in your browser: PDF to Word, merge, compress and split PDFs, a CBM & chargeable weight calculator for air/sea freight, background remover, math solver and text to speech. No uploads, no sign-up.">
+<title>Free Tools — PDF, Logistics & AI Tools, 100% Browser-Based</title>
+<meta name="description" content="Free online tools that run entirely in your browser: a CBM & chargeable weight calculator for air and sea freight, PDF converter tools, and an AI background remover. No uploads, no sign-up.">
 <link rel="canonical" href="https://huangjun430-ctrl.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231a56db'/%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <style>
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:#0f172a;color:#e2e8f0}
-  main{max-width:880px;margin:0 auto;padding:40px 18px 60px}
-  h1{font-size:30px;margin:0 0 8px} .sub{color:#94a3b8;line-height:1.6;margin:0 0 28px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-  a.card{display:block;background:#1e293b;border:1px solid #334155;border-radius:14px;padding:18px;color:#e2e8f0;text-decoration:none}
-  a.card:hover{border-color:#38bdf8} a.card b{color:#38bdf8;font-size:17px;display:block;margin-bottom:6px}
-  a.card span{color:#94a3b8;font-size:14px;line-height:1.55}
-  footer{color:#64748b;font-size:13px;margin-top:36px}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:#fff;border-bottom:1px solid #e3e8f0}
+  .header-in{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:17px}
+  .brand-mark{width:28px;height:28px;border-radius:7px;background:#1a56db;display:grid;place-items:center}
+  nav{display:flex;gap:22px;font-size:14.5px;color:#475569}
+  nav a:hover{color:#1a56db}
+  .hero{text-align:center;padding:64px 20px 40px}
+  .hero h1{font-size:40px;margin:0 0 12px;letter-spacing:-.5px}
+  .hero p{color:#5b6b82;font-size:17px;line-height:1.6;margin:0 auto;max-width:620px}
+  .pill{display:inline-block;margin-top:18px;background:#e8effc;color:#1a56db;font-size:13.5px;font-weight:600;padding:7px 14px;border-radius:999px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:14px}
+  .card{background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:26px 24px;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+  .card:hover{border-color:#1a56db;box-shadow:0 8px 24px rgba(15,23,42,.07)}
+  .icon{width:46px;height:46px;border-radius:12px;background:#e8effc;display:grid;place-items:center;margin-bottom:16px}
+  .badge{align-self:flex-start;background:#1a56db;color:#fff;font-size:11px;font-weight:700;letter-spacing:.4px;padding:3px 9px;border-radius:999px;margin-bottom:10px}
+  .card h2{font-size:19px;margin:0 0 8px;line-height:1.35}
+  .card p{color:#5b6b82;font-size:14.5px;line-height:1.6;margin:0 0 18px;flex:1}
+  .cta{color:#1a56db;font-weight:600;font-size:14.5px}
+  .all{text-align:center;color:#5b6b82;font-size:14.5px;padding:26px 20px 8px;line-height:2}
+  .all a{color:#475569}.all a:hover{color:#1a56db}
+  .all .sep{color:#cbd5e1;margin:0 8px}
+  .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:36px 0 8px}
+  .trust div{text-align:center;padding:0 12px}
+  .trust h3{font-size:15.5px;margin:0 0 6px}
+  .trust p{color:#5b6b82;font-size:14px;line-height:1.6;margin:0}
+  footer{border-top:1px solid #e3e8f0;margin-top:44px;padding:22px 0 30px;color:#64748b;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media(max-width:820px){.cards,.trust{grid-template-columns:1fr}.hero h1{font-size:32px}nav{display:none}}
 </style>
 </head>
 <body>
-<main>
-  <h1>Free, Fast, Local Tools</h1>
-  <p class="sub">Free tools that run entirely in your browser. No uploads, no accounts, no popups — your files never leave your computer. 免费在线工具，全部在浏览器本地运行，不上传文件。</p>
-  <div class="grid">
-    <a class="card" href="free-pdf-tools/cbm-calculator.html"><b>CBM &amp; Chargeable Weight Calculator</b><span>Cubic meters, volumetric weight for air (÷6000), express (÷5000) and sea LCL, container fill, Amazon FBA carton check. 体积重/计费重计算器。</span></a>
-    <a class="card" href="free-pdf-tools/"><b>PDF Tools</b><span>PDF to Word, Word to PDF, PDF to Excel, merge, compress, split, JPG to PDF.</span></a>
-    <a class="card" href="free-pdf-tools/background-remover.html"><b>Background Remover</b><span>Remove photo backgrounds with AI, in your browser. No upload.</span></a>
-    <a class="card" href="free-pdf-tools/math-solver.html"><b>Math Solver</b><span>Solve equations, simplify, factor, differentiate, integrate and plot.</span></a>
-    <a class="card" href="free-pdf-tools/text-to-speech.html"><b>Text to Speech</b><span>Paste text and listen with natural browser voices.</span></a>
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="./">
+      <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+      Free Tools
+    </a>
+    <nav>
+      <a href="free-pdf-tools/cbm-calculator.html">Logistics</a>
+      <a href="free-pdf-tools/">PDF Tools</a>
+      <a href="free-pdf-tools/background-remover.html">AI Tools</a>
+      <a href="free-pdf-tools/">All Tools</a>
+    </nav>
   </div>
-  <footer>Pure static site · Zero uploads · Zero tracking</footer>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Free, Fast, Local Tools</h1>
+    <p>Every tool runs entirely in your browser. No uploads, no accounts, no popups — your files never leave your computer.</p>
+    <span class="pill">100% free · No sign-up · No daily limits</span>
+  </section>
+
+  <section class="cards">
+    <a class="card" href="free-pdf-tools/cbm-calculator.html">
+      <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a56db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span>
+      <span class="badge">FEATURED</span>
+      <h2>CBM &amp; Chargeable Weight Calculator</h2>
+      <p>Cubic meters and volumetric weight for air freight, express and sea LCL, with container fill and an Amazon FBA carton check.</p>
+      <span class="cta">Open Calculator →</span>
+    </a>
+
+    <a class="card" href="free-pdf-tools/">
+      <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a56db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span>
+      <h2>PDF Tools</h2>
+      <p>Convert PDF to Word or Excel, merge, compress and split PDFs, and turn images into PDF — all locally.</p>
+      <span class="cta">Browse PDF Tools →</span>
+    </a>
+
+    <a class="card" href="free-pdf-tools/background-remover.html">
+      <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a56db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span>
+      <h2>Background Remover</h2>
+      <p>Remove the background from any photo with AI, right in your browser. Transparent PNG, no upload.</p>
+      <span class="cta">Remove Background →</span>
+    </a>
+  </section>
+
+  <p class="all">
+    More tools:
+    <a href="free-pdf-tools/pdf-to-word.html">PDF to Word</a><span class="sep">·</span><a href="free-pdf-tools/compress-pdf.html">Compress PDF</a><span class="sep">·</span><a href="free-pdf-tools/merge-pdf.html">Merge PDF</a><span class="sep">·</span><a href="free-pdf-tools/math-solver.html">Math Solver</a><span class="sep">·</span><a href="free-pdf-tools/text-to-speech.html">Text to Speech</a><span class="sep">·</span><a href="free-pdf-tools/">View all 11 tools</a>
+  </p>
+
+  <section class="trust">
+    <div><h3>100% Client-Side</h3><p>All processing happens in your browser memory. Nothing is sent to a server.</p></div>
+    <div><h3>Truly Free</h3><p>No sign-up walls, no daily limits, and no pay-to-download tricks.</p></div>
+    <div><h3>No Tracking</h3><p>A pure static site. Zero uploads, zero accounts, zero tracking.</p></div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+    <span>Free Tools — free, fast, local.</span>
+    <span>Your files never leave your device.</span>
+  </div>
+</footer>
 </body>
 </html>
